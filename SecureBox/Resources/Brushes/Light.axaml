@@ -9,13 +9,13 @@
                         <Border Background="{StaticResource Primary}" CornerRadius="8" Padding="10" Margin="0,0,4,0">
                             <StackPanel>
                                 <TextBlock Text="Primary" Foreground="{StaticResource OnPrimary}" FontWeight="Medium" />
-                                <TextBlock Text="#5360ED" Foreground="{StaticResource OnPrimary}" FontSize="11" Opacity="0.8" />
+                                <TextBlock Text="#4652E0" Foreground="{StaticResource OnPrimary}" FontSize="11" Opacity="0.8" />
                             </StackPanel>
                         </Border>
                         <Border Background="{StaticResource PrimaryContainer}" CornerRadius="8" Padding="10" Margin="4,0,0,0">
                             <StackPanel>
                                 <TextBlock Text="PrimaryContainer" Foreground="{StaticResource OnPrimaryContainer}" FontWeight="Medium" TextWrapping="Wrap" />
-                                <TextBlock Text="#DEE0FF" Foreground="{StaticResource OnPrimaryContainer}" FontSize="11" Opacity="0.8" />
+                                <TextBlock Text="#D3D8FF" Foreground="{StaticResource OnPrimaryContainer}" FontSize="11" Opacity="0.8" />
                             </StackPanel>
                         </Border>
                     </UniformGrid>
@@ -73,13 +73,13 @@
                         <Border Background="{StaticResource Surface}" BorderBrush="{StaticResource Outline}" BorderThickness="1" CornerRadius="8" Padding="10" Margin="0,0,4,0">
                             <StackPanel>
                                 <TextBlock Text="Surface" Foreground="{StaticResource OnSurface}" FontWeight="Medium" />
-                                <TextBlock Text="#F3F4FB" Foreground="{StaticResource OnSurface}" FontSize="11" Opacity="0.8" />
+                                <TextBlock Text="#FFFFFF" Foreground="{StaticResource OnSurface}" FontSize="11" Opacity="0.8" />
                             </StackPanel>
                         </Border>
                         <Border Background="{StaticResource SurfaceVariant}" BorderBrush="{StaticResource Outline}" BorderThickness="1" CornerRadius="8" Padding="10" Margin="4,0,0,0">
                             <StackPanel>
                                 <TextBlock Text="SurfaceVariant" Foreground="{StaticResource OnSurfaceVariant}" FontWeight="Medium" />
-                                <TextBlock Text="#EAEBF4" Foreground="{StaticResource OnSurfaceVariant}" FontSize="11" Opacity="0.8" />
+                                <TextBlock Text="#F6F7FD" Foreground="{StaticResource OnSurfaceVariant}" FontSize="11" Opacity="0.8" />
                             </StackPanel>
                         </Border>
                     </UniformGrid>
@@ -88,7 +88,7 @@
                     <Border Background="{StaticResource Background}" BorderBrush="{StaticResource Outline}" BorderThickness="1" CornerRadius="8" Padding="10">
                         <StackPanel>
                             <TextBlock Text="Background" Foreground="{StaticResource OnBackground}" FontWeight="Medium" />
-                            <TextBlock Text="#FDFBFF" Foreground="{StaticResource OnBackground}" FontSize="11" Opacity="0.8" />
+                            <TextBlock Text="#E8EAF8" Foreground="{StaticResource OnBackground}" FontSize="11" Opacity="0.8" />
                         </StackPanel>
                     </Border>
 
@@ -134,45 +134,45 @@
     -->
 
     <!--  Primary colors and their corresponding foreground/content colors.  -->
-    <Color x:Key="PrimaryColor">#5360ED</Color>
-    <SolidColorBrush x:Key="Primary" Color="#5360ED" />
+    <Color x:Key="PrimaryColor">#4652E0</Color>
+    <SolidColorBrush x:Key="Primary" Color="#4652E0" />
     <Color x:Key="OnPrimaryColor">#FFFFFF</Color>
     <SolidColorBrush x:Key="OnPrimary" Color="#FFFFFF" />
-    <Color x:Key="PrimaryContainerColor">#DEE0FF</Color>
-    <SolidColorBrush x:Key="PrimaryContainer" Color="#DEE0FF" />
-    <Color x:Key="OnPrimaryContainerColor">#001A6C</Color>
-    <SolidColorBrush x:Key="OnPrimaryContainer" Color="#001A6C" />
+    <Color x:Key="PrimaryContainerColor">#D3D8FF</Color>
+    <SolidColorBrush x:Key="PrimaryContainer" Color="#D3D8FF" />
+    <Color x:Key="OnPrimaryContainerColor">#18206E</Color>
+    <SolidColorBrush x:Key="OnPrimaryContainer" Color="#18206E" />
 
     <!--  Accent used to fill the main action buttons and checked states.  -->
-    <Color x:Key="AccentColor">#3B48C9</Color>
-    <SolidColorBrush x:Key="Accent" Color="#3B48C9" />
-    <SolidColorBrush x:Key="AccentHover" Color="#4A57D6" />
-    <SolidColorBrush x:Key="AccentPressed" Color="#3240B5" />
+    <Color x:Key="AccentColor">#4652E0</Color>
+    <SolidColorBrush x:Key="Accent" Color="#4652E0" />
+    <SolidColorBrush x:Key="AccentHover" Color="#5661EA" />
+    <SolidColorBrush x:Key="AccentPressed" Color="#3B46C8" />
     <Color x:Key="OnAccentColor">#FFFFFF</Color>
     <SolidColorBrush x:Key="OnAccent" Color="#FFFFFF" />
 
     <!--  Tonal button for the secondary actions, such as cancel or sign up.  -->
-    <SolidColorBrush x:Key="ButtonSecondary" Color="#E6E7F2" />
-    <SolidColorBrush x:Key="ButtonSecondaryHover" Color="#DADCEB" />
-    <SolidColorBrush x:Key="ButtonSecondaryBorder" Color="#C9CBDA" />
-    <SolidColorBrush x:Key="OnButtonSecondary" Color="#1F2030" />
+    <SolidColorBrush x:Key="ButtonSecondary" Color="#EEF0FB" />
+    <SolidColorBrush x:Key="ButtonSecondaryHover" Color="#E2E5F7" />
+    <SolidColorBrush x:Key="ButtonSecondaryBorder" Color="#D3D7EE" />
+    <SolidColorBrush x:Key="OnButtonSecondary" Color="#1D1F33" />
 
     <!--  Background of a plain button or icon button under the pointer.  -->
-    <SolidColorBrush x:Key="ControlHover" Color="#E2E4F0" />
+    <SolidColorBrush x:Key="ControlHover" Color="#EBEDFA" />
 
     <!--  Text inputs, combo boxes and numeric inputs.  -->
     <SolidColorBrush x:Key="InputBackground" Color="#FFFFFF" />
-    <SolidColorBrush x:Key="InputBorder" Color="#C3C5D3" />
-    <SolidColorBrush x:Key="InputBorderHover" Color="#9A9DB0" />
-    <SolidColorBrush x:Key="InputPlaceholder" Color="#8A8C99" />
+    <SolidColorBrush x:Key="InputBorder" Color="#CACEE6" />
+    <SolidColorBrush x:Key="InputBorderHover" Color="#9FA5CC" />
+    <SolidColorBrush x:Key="InputPlaceholder" Color="#8A8DA6" />
 
     <!--  Rows and cards of the secret lists.  -->
-    <SolidColorBrush x:Key="ItemHover" Color="#E4E7FA" />
-    <SolidColorBrush x:Key="ItemSelected" Color="#D3D8FA" />
+    <SolidColorBrush x:Key="ItemHover" Color="#F0F2FF" />
+    <SolidColorBrush x:Key="ItemSelected" Color="#DFE3FF" />
 
     <!--  Tabs stay neutral, so that only actions use the accent.  -->
-    <SolidColorBrush x:Key="SelectedTab" Color="#E2E4F2" />
-    <SolidColorBrush x:Key="TabHover" Color="#EAEBF5" />
+    <SolidColorBrush x:Key="SelectedTab" Color="#ECEEFB" />
+    <SolidColorBrush x:Key="TabHover" Color="#F3F4FC" />
 
     <!--  Secondary colors and their corresponding foreground/content colors.  -->
     <Color x:Key="SecondaryColor">#5B5D72</Color>
@@ -205,26 +205,26 @@
     <SolidColorBrush x:Key="OnErrorContainer" Color="#410002" />
 
     <!--  Surface colors used for application components and containers.  -->
-    <Color x:Key="SurfaceColor">#F3F4FB</Color>
-    <SolidColorBrush x:Key="Surface" Color="#F3F4FB" />
-    <Color x:Key="OnSurfaceColor">#22232B</Color>
-    <SolidColorBrush x:Key="OnSurface" Color="#22232B" />
-    <Color x:Key="SurfaceVariantColor">#EAEBF4</Color>
-    <SolidColorBrush x:Key="SurfaceVariant" Color="#EAEBF4" />
-    <Color x:Key="OnSurfaceVariantColor">#5F6170</Color>
-    <SolidColorBrush x:Key="OnSurfaceVariant" Color="#5F6170" />
+    <Color x:Key="SurfaceColor">#FFFFFF</Color>
+    <SolidColorBrush x:Key="Surface" Color="#FFFFFF" />
+    <Color x:Key="OnSurfaceColor">#1C1D2B</Color>
+    <SolidColorBrush x:Key="OnSurface" Color="#1C1D2B" />
+    <Color x:Key="SurfaceVariantColor">#F6F7FD</Color>
+    <SolidColorBrush x:Key="SurfaceVariant" Color="#F6F7FD" />
+    <Color x:Key="OnSurfaceVariantColor">#5D6080</Color>
+    <SolidColorBrush x:Key="OnSurfaceVariant" Color="#5D6080" />
 
     <!--  Background colors used for the main application surface.  -->
-    <Color x:Key="BackgroundColor">#FDFBFF</Color>
-    <SolidColorBrush x:Key="Background" Color="#FDFBFF" />
-    <Color x:Key="OnBackgroundColor">#1A1B1F</Color>
-    <SolidColorBrush x:Key="OnBackground" Color="#1A1B1F" />
+    <Color x:Key="BackgroundColor">#E8EAF8</Color>
+    <SolidColorBrush x:Key="Background" Color="#E8EAF8" />
+    <Color x:Key="OnBackgroundColor">#1C1D2B</Color>
+    <SolidColorBrush x:Key="OnBackground" Color="#1C1D2B" />
 
     <!--  Outline colors used for borders, dividers, and secondary visual elements.  -->
-    <Color x:Key="OutlineColor">#9A9DB0</Color>
-    <SolidColorBrush x:Key="Outline" Color="#9A9DB0" />
-    <Color x:Key="OutlineVariantColor">#D3D5E1</Color>
-    <SolidColorBrush x:Key="OutlineVariant" Color="#D3D5E1" />
+    <Color x:Key="OutlineColor">#9EA2BD</Color>
+    <SolidColorBrush x:Key="Outline" Color="#9EA2BD" />
+    <Color x:Key="OutlineVariantColor">#E1E3F1</Color>
+    <SolidColorBrush x:Key="OutlineVariant" Color="#E1E3F1" />
 
     <!--  Inverse colors used when content is displayed against an inverted surface.  -->
     <Color x:Key="InverseSurfaceColor">#303036</Color>
@@ -235,7 +235,7 @@
     <SolidColorBrush x:Key="InversePrimary" Color="#BAC4FF" />
 
     <!--  Colors used for surface elevation and tonal overlays.  -->
-    <SolidColorBrush x:Key="SurfaceTint" Color="#5360ED" />
+    <SolidColorBrush x:Key="SurfaceTint" Color="#4652E0" />
 
     <!--  Additional semantic colors not covered by the standard theme palette.  -->
     <Color x:Key="SuccessColor">#2E7D4F</Color>
@@ -260,50 +260,50 @@
     <SolidColorBrush x:Key="TextControlBackground" Color="#FFFFFF" />
     <SolidColorBrush x:Key="TextControlBackgroundPointerOver" Color="#FFFFFF" />
     <SolidColorBrush x:Key="TextControlBackgroundFocused" Color="#FFFFFF" />
-    <SolidColorBrush x:Key="TextControlBorderBrush" Color="#C3C5D3" />
-    <SolidColorBrush x:Key="TextControlBorderBrushPointerOver" Color="#9A9DB0" />
-    <SolidColorBrush x:Key="TextControlBorderBrushFocused" Color="#5360ED" />
-    <SolidColorBrush x:Key="TextControlForeground" Color="#22232B" />
-    <SolidColorBrush x:Key="TextControlForegroundPointerOver" Color="#22232B" />
-    <SolidColorBrush x:Key="TextControlForegroundFocused" Color="#22232B" />
-    <SolidColorBrush x:Key="TextControlPlaceholderForeground" Color="#8A8C99" />
-    <SolidColorBrush x:Key="TextControlPlaceholderForegroundPointerOver" Color="#8A8C99" />
-    <SolidColorBrush x:Key="TextControlPlaceholderForegroundFocused" Color="#8A8C99" />
-    <SolidColorBrush x:Key="TextControlButtonForeground" Color="#5F6170" />
-    <SolidColorBrush x:Key="TextControlButtonForegroundPointerOver" Color="#22232B" />
+    <SolidColorBrush x:Key="TextControlBorderBrush" Color="#CACEE6" />
+    <SolidColorBrush x:Key="TextControlBorderBrushPointerOver" Color="#9FA5CC" />
+    <SolidColorBrush x:Key="TextControlBorderBrushFocused" Color="#4652E0" />
+    <SolidColorBrush x:Key="TextControlForeground" Color="#1C1D2B" />
+    <SolidColorBrush x:Key="TextControlForegroundPointerOver" Color="#1C1D2B" />
+    <SolidColorBrush x:Key="TextControlForegroundFocused" Color="#1C1D2B" />
+    <SolidColorBrush x:Key="TextControlPlaceholderForeground" Color="#8A8DA6" />
+    <SolidColorBrush x:Key="TextControlPlaceholderForegroundPointerOver" Color="#8A8DA6" />
+    <SolidColorBrush x:Key="TextControlPlaceholderForegroundFocused" Color="#8A8DA6" />
+    <SolidColorBrush x:Key="TextControlButtonForeground" Color="#5D6080" />
+    <SolidColorBrush x:Key="TextControlButtonForegroundPointerOver" Color="#1C1D2B" />
 
     <SolidColorBrush x:Key="ComboBoxBackground" Color="#FFFFFF" />
-    <SolidColorBrush x:Key="ComboBoxBackgroundPointerOver" Color="#FAFAFF" />
-    <SolidColorBrush x:Key="ComboBoxBackgroundPressed" Color="#FAFAFF" />
+    <SolidColorBrush x:Key="ComboBoxBackgroundPointerOver" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="ComboBoxBackgroundPressed" Color="#FFFFFF" />
     <SolidColorBrush x:Key="ComboBoxBackgroundFocused" Color="#FFFFFF" />
-    <SolidColorBrush x:Key="ComboBoxBorderBrush" Color="#C3C5D3" />
-    <SolidColorBrush x:Key="ComboBoxBorderBrushPointerOver" Color="#9A9DB0" />
-    <SolidColorBrush x:Key="ComboBoxBorderBrushPressed" Color="#5360ED" />
-    <SolidColorBrush x:Key="ComboBoxBorderBrushFocused" Color="#5360ED" />
-    <SolidColorBrush x:Key="ComboBoxForeground" Color="#22232B" />
-    <SolidColorBrush x:Key="ComboBoxDropDownGlyphForeground" Color="#5F6170" />
-    <SolidColorBrush x:Key="ComboBoxDropDownBackground" Color="#F3F4FB" />
-    <SolidColorBrush x:Key="ComboBoxDropDownBorderBrush" Color="#D3D5E1" />
-    <SolidColorBrush x:Key="ComboBoxItemForeground" Color="#22232B" />
-    <SolidColorBrush x:Key="ComboBoxItemBackgroundPointerOver" Color="#E4E7FA" />
-    <SolidColorBrush x:Key="ComboBoxItemBackgroundPressed" Color="#D3D8FA" />
-    <SolidColorBrush x:Key="ComboBoxItemBackgroundSelected" Color="#D3D8FA" />
-    <SolidColorBrush x:Key="ComboBoxItemBackgroundSelectedPointerOver" Color="#C8CEF8" />
-    <SolidColorBrush x:Key="ComboBoxItemForegroundPointerOver" Color="#22232B" />
-    <SolidColorBrush x:Key="ComboBoxItemForegroundSelected" Color="#1F2030" />
-    <SolidColorBrush x:Key="ComboBoxItemForegroundSelectedPointerOver" Color="#1F2030" />
+    <SolidColorBrush x:Key="ComboBoxBorderBrush" Color="#CACEE6" />
+    <SolidColorBrush x:Key="ComboBoxBorderBrushPointerOver" Color="#9FA5CC" />
+    <SolidColorBrush x:Key="ComboBoxBorderBrushPressed" Color="#4652E0" />
+    <SolidColorBrush x:Key="ComboBoxBorderBrushFocused" Color="#4652E0" />
+    <SolidColorBrush x:Key="ComboBoxForeground" Color="#1C1D2B" />
+    <SolidColorBrush x:Key="ComboBoxDropDownGlyphForeground" Color="#5D6080" />
+    <SolidColorBrush x:Key="ComboBoxDropDownBackground" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="ComboBoxDropDownBorderBrush" Color="#E1E3F1" />
+    <SolidColorBrush x:Key="ComboBoxItemForeground" Color="#1C1D2B" />
+    <SolidColorBrush x:Key="ComboBoxItemBackgroundPointerOver" Color="#F0F2FF" />
+    <SolidColorBrush x:Key="ComboBoxItemBackgroundPressed" Color="#DFE3FF" />
+    <SolidColorBrush x:Key="ComboBoxItemBackgroundSelected" Color="#DFE3FF" />
+    <SolidColorBrush x:Key="ComboBoxItemBackgroundSelectedPointerOver" Color="#D3D9FF" />
+    <SolidColorBrush x:Key="ComboBoxItemForegroundPointerOver" Color="#1C1D2B" />
+    <SolidColorBrush x:Key="ComboBoxItemForegroundSelected" Color="#1C1D2B" />
+    <SolidColorBrush x:Key="ComboBoxItemForegroundSelectedPointerOver" Color="#1C1D2B" />
 
     <SolidColorBrush x:Key="RepeatButtonBackground" Color="#00000000" />
-    <SolidColorBrush x:Key="RepeatButtonBackgroundPointerOver" Color="#E2E4F0" />
-    <SolidColorBrush x:Key="RepeatButtonBackgroundPressed" Color="#D0D3E6" />
+    <SolidColorBrush x:Key="RepeatButtonBackgroundPointerOver" Color="#EBEDFA" />
+    <SolidColorBrush x:Key="RepeatButtonBackgroundPressed" Color="#D8DCF2" />
     <SolidColorBrush x:Key="RepeatButtonBorderBrush" Color="#00000000" />
     <SolidColorBrush x:Key="RepeatButtonBorderBrushPointerOver" Color="#00000000" />
     <SolidColorBrush x:Key="RepeatButtonBorderBrushPressed" Color="#00000000" />
-    <SolidColorBrush x:Key="RepeatButtonForeground" Color="#5F6170" />
-    <SolidColorBrush x:Key="RepeatButtonForegroundPointerOver" Color="#22232B" />
-    <SolidColorBrush x:Key="RepeatButtonForegroundPressed" Color="#22232B" />
+    <SolidColorBrush x:Key="RepeatButtonForeground" Color="#5D6080" />
+    <SolidColorBrush x:Key="RepeatButtonForegroundPointerOver" Color="#1C1D2B" />
+    <SolidColorBrush x:Key="RepeatButtonForegroundPressed" Color="#1C1D2B" />
 
-    <SolidColorBrush x:Key="HyperlinkButtonForeground" Color="#3B48C9" />
-    <SolidColorBrush x:Key="HyperlinkButtonForegroundPointerOver" Color="#5360ED" />
-    <SolidColorBrush x:Key="HyperlinkButtonForegroundPressed" Color="#3B48C9" />
+    <SolidColorBrush x:Key="HyperlinkButtonForeground" Color="#3B46C8" />
+    <SolidColorBrush x:Key="HyperlinkButtonForegroundPointerOver" Color="#4652E0" />
+    <SolidColorBrush x:Key="HyperlinkButtonForegroundPressed" Color="#3B46C8" />
 </ResourceDictionary>
