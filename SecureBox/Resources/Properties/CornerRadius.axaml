@@ -2,10 +2,10 @@
     <Styles.Resources>
 
         <!-- Standard corner radius used throughout the application. -->
-        <CornerRadius x:Key="ContentCornerRadius">4</CornerRadius>
+        <CornerRadius x:Key="ContentCornerRadius">6</CornerRadius>
         <CornerRadius x:Key="DefaultCornerRadius">16</CornerRadius>
         <CornerRadius x:Key="CardCornerRadius">8</CornerRadius>
-        <CornerRadius x:Key="ButtonCornerRadius">4</CornerRadius>
+        <CornerRadius x:Key="ButtonCornerRadius">6</CornerRadius>
         <CornerRadius x:Key="ModalCornerRadius">8</CornerRadius>
 
     </Styles.Resources>

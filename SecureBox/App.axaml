@@ -13,7 +13,7 @@
         <!--  Fluent controls use the accent of the application instead of their light blue  -->
         <FluentTheme>
             <FluentTheme.Palettes>
-                <ColorPaletteResources x:Key="Dark" Accent="#1A3B8C" />
+                <ColorPaletteResources x:Key="Dark" Accent="#5B67E8" />
                 <ColorPaletteResources x:Key="Light" Accent="#3B48C9" />
             </FluentTheme.Palettes>
         </FluentTheme>

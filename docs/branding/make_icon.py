@@ -6,14 +6,15 @@ import math, os, struct, sys, zlib
 
 S = 512.0  # design canvas
 
-# Dark wood palette, flat colours
-LID = (0x7A, 0x4C, 0x2B)
-LID_HI = (0x8E, 0x5B, 0x35)
-BODY = (0x66, 0x3F, 0x24)
-BODY_LO = (0x52, 0x32, 0x1C)
-LATCH = (0xE9, 0xB2, 0x3C)
-LATCH_HI = (0xF5, 0xCE, 0x6A)
-OUTLINE = (0x24, 0x13, 0x0A)
+# Palette of the app theme: indigo chest (Primary / Accent) with the gold
+# Tertiary colour on the latch, flat colours
+LID = (0x53, 0x60, 0xED)
+LID_HI = (0x7B, 0x86, 0xF5)
+BODY = (0x3B, 0x48, 0xC9)
+BODY_LO = (0x2E, 0x39, 0xA6)
+LATCH = (0xFF, 0xD4, 0x3B)
+LATCH_HI = (0xFF, 0xEC, 0x9A)
+OUTLINE = (0x12, 0x15, 0x3A)
 OUTLINE_W = 22.0
 
 # Flat front view: a pill-shaped lid floating above a rounded body, joined by the latch.
@@ -51,6 +52,10 @@ def layers():
     latch = lambda x, y: sd_rrect(x, y, LATCH_R)
     shape(latch, LATCH)
     L.append((inside(latch, lambda x, y: max(y - 214, latch(x, y) + OUTLINE_W + 12)), LATCH_HI, 1.0, 0))
+    # Keyhole: a round head over a short slot, in the outline colour
+    keyhole = lambda x, y: min(math.hypot(x - 256, y - 234) - 14,
+                               sd_rrect(x, y, (249, 236, 263, 266, 4)))
+    L.append((keyhole, OUTLINE, 1.0, 0))
     return L
 
 

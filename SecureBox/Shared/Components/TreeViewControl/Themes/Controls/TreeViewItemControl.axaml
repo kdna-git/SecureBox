@@ -30,7 +30,7 @@
                         <!--  Grid principal  -->
                         <Grid
                             x:Name="Item"
-                            Height="30"
+                            Height="32"
                             Background="{TemplateBinding Background}"
                             ColumnDefinitions="3*,3*,*"
                             IsVisible="{Binding IsVisible}">
@@ -55,19 +55,27 @@
                                     <!--  Chevron  -->
                                     <local:ChevronSwitch
                                         x:Name="Chevron"
-                                        Margin="6"
+                                        Width="22"
+                                        Height="22"
+                                        Margin="2,0"
+                                        VerticalAlignment="Center"
                                         ChevronColor="{DynamicResource OnSurfaceVariant}"
                                         IsChecked="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=IsExpanded}" />
 
                                     <!--  File Icon  -->
                                     <components:FileIcon
-                                        Margin="4"
+                                        Width="20"
+                                        Margin="2,0,4,0"
+                                        VerticalAlignment="Center"
                                         Extension="{Binding Extension}"
                                         Type="{Binding Type}" />
 
                                     <!--  Favourite Button  -->
                                     <Button
+                                        Width="20"
+                                        Height="20"
                                         HorizontalAlignment="Right"
+                                        VerticalAlignment="Center"
                                         Background="Transparent"
                                         BorderThickness="0"
                                         Classes.Favorite="{Binding IsFavorite}"
@@ -98,7 +106,8 @@
 
                                     <!--  Node Name Text  -->
                                     <TextBlock
-                                        Margin="6"
+                                        Margin="6,0"
+                                        VerticalAlignment="Center"
                                         Foreground="{DynamicResource OnSurface}"
                                         Text="{Binding Name}"
                                         TextTrimming="CharacterEllipsis" />
@@ -113,8 +122,9 @@
                                 BorderThickness="0,0,1,0">
                                 <TextBlock
                                     MaxWidth="{Binding Bounds.Width, ElementName=BorderPath, Converter={StaticResource WidthMinusMarginConverter}}"
-                                    Margin="6"
-                                    Foreground="{DynamicResource OnSurface}"
+                                    Margin="8,0"
+                                    VerticalAlignment="Center"
+                                    Foreground="{DynamicResource OnSurfaceVariant}"
                                     Text="{Binding RelativePath}"
                                     TextTrimming="CharacterEllipsis" />
                             </Border>
@@ -122,9 +132,10 @@
                             <!--  Size  -->
                             <TextBlock
                                 Grid.Column="2"
-                                Margin="6,6,14,6"
+                                Margin="6,0,14,0"
                                 HorizontalAlignment="Right"
-                                Foreground="{DynamicResource OnSurface}"
+                                VerticalAlignment="Center"
+                                Foreground="{DynamicResource OnSurfaceVariant}"
                                 Text="{Binding Size, Converter={cnvts:SizeConverter}}" />
                         </Grid>
 
@@ -138,7 +149,7 @@
 
         <!--  IsMouseOver  -->
         <Style Selector="^:pointerover /template/ Grid#Item">
-            <Setter Property="Background" Value="{DynamicResource PrimaryContainer}" />
+            <Setter Property="Background" Value="{DynamicResource ItemHover}" />
         </Style>
         <Style Selector="^:pointerover /template/ Grid#Item TextBlock">
             <Setter Property="Foreground" Value="{DynamicResource OnSurface}" />
@@ -149,7 +160,7 @@
 
         <!--  IsSelected  -->
         <Style Selector="^:selected /template/ Grid#Item">
-            <Setter Property="Background" Value="{DynamicResource SecondaryContainer}" />
+            <Setter Property="Background" Value="{DynamicResource ItemSelected}" />
         </Style>
         <Style Selector="^:selected /template/ Grid#Item TextBlock">
             <Setter Property="Foreground" Value="{DynamicResource OnSurface}" />

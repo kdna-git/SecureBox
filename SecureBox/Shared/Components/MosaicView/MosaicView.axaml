@@ -27,10 +27,10 @@
             <Setter Property="BorderThickness" Value="1" />
         </Style>
         <Style Selector="ListBox.Mosaic ListBoxItem:pointerover /template/ ContentPresenter#PART_ContentPresenter">
-            <Setter Property="Background" Value="{DynamicResource PrimaryContainer}" />
+            <Setter Property="Background" Value="{DynamicResource ItemHover}" />
         </Style>
         <Style Selector="ListBox.Mosaic ListBoxItem:selected /template/ ContentPresenter#PART_ContentPresenter">
-            <Setter Property="Background" Value="{DynamicResource SecondaryContainer}" />
+            <Setter Property="Background" Value="{DynamicResource ItemSelected}" />
             <Setter Property="BorderBrush" Value="{DynamicResource Primary}" />
         </Style>
 

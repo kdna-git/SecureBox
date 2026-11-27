@@ -6,6 +6,7 @@ using Avalonia.Input;
 using Avalonia.VisualTree;
 using FluentAssertions;
 using FluentIcons.Common;
+using SecureBox.Components.FileIcon;
 using SecureBox.Components.TreeViewControl;
 using SecureBox.Config;
 using SecureBox.ViewModels;
@@ -36,6 +37,21 @@ public class SecretsViewTests
             app.Navigate<SecretsViewModel>();
 
             app.TreeRows().Should().NotBeEmpty().And.OnlyContain(r => r.HasIcon());
+        });
+
+    [Fact]
+    public Task Tree_ChoosesTheIconFromTheTypeOfTheItem() =>
+        HeadlessTest.Run(async () =>
+        {
+            using var app = await AppHarness.StartAsync();
+
+            app.Navigate<SecretsViewModel>();
+            app.TreeRow("Work").IsExpanded = true;
+            app.Render();
+
+            app.TreeRow("Work").IconKind().Should().Be(FileIconKind.Folder);
+            app.TreeRow("Email").IconKind().Should().Be(FileIconKind.Secret);
+            app.TreeRow("contract").IconKind().Should().Be(FileIconKind.Pdf);
         });
 
     [Fact]

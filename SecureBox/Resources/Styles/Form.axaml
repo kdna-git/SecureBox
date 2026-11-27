@@ -1,53 +1,35 @@
 <Styles xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
 
      <!--
-        Base styling for form action buttons.
-        Provides consistent alignment, sizing, template behavior, and interaction states.
+        Base styling for form action buttons. They are as tall as the text boxes
+        above them, and keep the hover and pressed states of the base button.
     -->
     <Style Selector="Button.Form">
-        <Setter Property="Padding" Value="0,4" />
+        <Setter Property="MinHeight" Value="36" />
+        <Setter Property="Padding" Value="16,0" />
         <Setter Property="HorizontalContentAlignment" Value="Center" />
         <Setter Property="VerticalContentAlignment" Value="Center" />
+        <Setter Property="FontWeight" Value="{DynamicResource FontWeightSemiBold}" />
+        <Setter Property="CornerRadius" Value="{DynamicResource ButtonCornerRadius}" />
+    </Style>
 
-        <!-- Custom template used to apply the form button's content, border, and corner radius. -->
-        <Setter Property="Template">
-            <ControlTemplate>
-                <Border
-                    MinWidth="{TemplateBinding MinWidth}"
-                    Padding="{TemplateBinding Padding}"
-                    Background="{TemplateBinding Background}"
-                    BorderBrush="{TemplateBinding BorderBrush}"
-                    BorderThickness="{TemplateBinding BorderThickness}"
-                    CornerRadius="{DynamicResource ContentCornerRadius}">
-                    <ContentPresenter
-                        HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
-                        VerticalAlignment="{TemplateBinding VerticalContentAlignment}"
-                        Content="{TemplateBinding Content}"
-                        ContentTemplate="{TemplateBinding ContentTemplate}" />
-                </Border>
-            </ControlTemplate>
-        </Setter>
-
-        <!-- Form button interaction states. -->
-        <Style Selector="^:pointerover">
-            <Setter Property="Opacity" Value="0.9" />
-        </Style>
-
-        <Style Selector="^:pressed">
-            <Setter Property="RenderTransform" Value="scale(0.95)" />
-        </Style>
-
-        <Style Selector="^:disabled">
-            <Setter Property="Opacity" Value="0.5" />
-        </Style>
+    <!-- The global TextBlock style would draw the label at the body size. -->
+    <Style Selector="Button.Form TextBlock">
+        <Setter Property="FontSize" Value="{DynamicResource FontSizeControl}" />
     </Style>
 
     <!-- Primary action button used to submit a form. -->
     <Style Selector="Button.Form.Submit">
         <Setter Property="Background" Value="{DynamicResource Accent}" />
         <Setter Property="Foreground" Value="{DynamicResource OnAccent}" />
-        <Setter Property="FontWeight" Value="{DynamicResource FontWeightMedium}" />
         <Setter Property="BorderThickness" Value="0" />
+
+        <Style Selector="^:pointerover">
+            <Setter Property="Background" Value="{DynamicResource AccentHover}" />
+        </Style>
+        <Style Selector="^:pressed">
+            <Setter Property="Background" Value="{DynamicResource AccentPressed}" />
+        </Style>
 
         <!-- Ensure button content uses the primary button foreground color. -->
         <Style Selector="^ TextBlock">
@@ -55,15 +37,23 @@
         </Style>
     </Style>
 
-    <!-- Secondary action button used to cancel a form. -->
+    <!--
+        Secondary action button used to cancel a form or to take the other way
+        out (sign up). A tonal button, so it never outshines the submit button.
+    -->
     <Style Selector="Button.Form.Cancel">
-        <Setter Property="Background" Value="{DynamicResource InverseSurface}" />
-        <Setter Property="Foreground" Value="{DynamicResource InverseOnSurface}" />
-        <Setter Property="BorderThickness" Value="0" />
+        <Setter Property="Background" Value="{DynamicResource ButtonSecondary}" />
+        <Setter Property="Foreground" Value="{DynamicResource OnButtonSecondary}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource ButtonSecondaryBorder}" />
+        <Setter Property="BorderThickness" Value="1" />
+
+        <Style Selector="^:pointerover">
+            <Setter Property="Background" Value="{DynamicResource ButtonSecondaryHover}" />
+        </Style>
 
         <!-- Ensure button content uses the cancel button foreground color. -->
         <Style Selector="^ TextBlock">
-            <Setter Property="Foreground" Value="{DynamicResource InverseOnSurface}" />
+            <Setter Property="Foreground" Value="{DynamicResource OnButtonSecondary}" />
         </Style>
     </Style>
 
@@ -77,6 +67,7 @@
     <!-- Form field label text style. -->
     <Style Selector="TextBlock.Form.Label">
         <Setter Property="FontSize" Value="{DynamicResource FontSizeCaption}" />
+        <Setter Property="FontWeight" Value="{DynamicResource FontWeightMedium}" />
         <Setter Property="Foreground" Value="{DynamicResource OnSurfaceVariant}" />
     </Style>
 

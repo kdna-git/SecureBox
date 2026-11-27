@@ -2,9 +2,9 @@ using Avalonia.Controls;
 using Avalonia.VisualTree;
 using FluentIcons.Avalonia;
 using FluentIcons.Common;
+using SecureBox.Components.FileIcon;
 using SecureBox.Components.TreeViewControl;
 using SecureBox.ViewModels;
-using Shape = Avalonia.Controls.Shapes.Path;
 
 namespace SecureBox.UiTest;
 
@@ -63,11 +63,19 @@ internal static class Queries
         control.GetVisualDescendants().OfType<SymbolIcon>().Single(i => i.Symbol == Symbol.Star).IconVariant;
 
     /// <summary>
-    /// Whether the file icon of a row or a card has a shape to draw
+    /// Whether the file icon of a row or a card draws a symbol
     /// </summary>
     public static bool HasIcon(this Control control) =>
         control
             .GetVisualDescendants()
-            .OfType<Shape>()
-            .Any(p => p.Name == "Icon" && p.Data is not null && p.Bounds.Width > 0);
+            .OfType<FileIcon>()
+            .SelectMany(f => f.GetVisualDescendants().OfType<SymbolIcon>())
+            .Any(i => i.Name == "Icon" && i.Bounds.Width > 0);
+
+    /// <summary>
+    /// The kind of item the file icon of a row or a card shows (the first icon,
+    /// because an expanded row also holds the rows of its folder)
+    /// </summary>
+    public static FileIconKind IconKind(this Control control) =>
+        control.GetVisualDescendants().OfType<FileIcon>().First().Kind;
 }
