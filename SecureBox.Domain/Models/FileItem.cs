@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace SecureBox.Domain.Models;
+﻿namespace SecureBox.Domain.Models;
 
 public record class FileItem(
     string Name,
